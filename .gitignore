@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!environment.json
+!Scripts/
+!Scripts/*.py
+!Notebooks/
+!Notebooks/*.ipynb
+
+!EXECUTION_GUIDE.md
+!LICENSE
